@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aulia Febriyanti | Premium Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+--pink:#ff5ca8;
+--pink2:#ffb8d9;
+--glass:rgba(255,255,255,.18);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+html{scroll-behavior:smooth}
+body{
+background:linear-gradient(-45deg,#ffe5f2,#ffd6ea,#fbe4ff,#fff0f7);
+background-size:400% 400%;
+animation:bg 15s ease infinite;
+color:#222;
+overflow-x:hidden;
+}
+@keyframes bg{50%{background-position:100% 50%}}
+.blob{
+position:fixed;border-radius:50%;filter:blur(80px);z-index:-1;
+}
+.b1{width:300px;height:300px;background:#ff8ec7;top:0;left:0}
+.b2{width:350px;height:350px;background:#e5b3ff;right:0;bottom:0}
+nav{
+position:fixed;top:15px;left:50%;transform:translateX(-50%);
+width:90%;max-width:1200px;padding:15px 25px;
+background:rgba(255,255,255,.25);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.5);
+border-radius:25px;display:flex;justify-content:space-between;z-index:1000;
+}
+nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none;color:#333;font-weight:600}
+.logo{font-weight:800;color:var(--pink)}
+.hero{
+min-height:100vh;display:flex;align-items:center;justify-content:center;padding:120px 5%;
+}
+.hero-wrap{
+display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;max-width:1300px;
+}
+.glass{
+background:var(--glass);
+backdrop-filter:blur(22px);
+border:1px solid rgba(255,255,255,.45);
+border-radius:30px;
+box-shadow:0 10px 50px rgba(255,105,180,.18);
+}
+.hero-text{padding:40px}
+.hero-text h1{font-size:4rem;line-height:1}
+.hero-text h1 span{
+background:linear-gradient(90deg,#ff4f9f,#b04dff);
+-webkit-background-clip:text;color:transparent;
+}
+.hero-img{padding:25px;text-align:center}
+.hero-img img{
+width:100%;max-width:420px;border-radius:30px;
+box-shadow:0 0 60px rgba(255,105,180,.4);
+}
+.btn{
+display:inline-block;padding:14px 24px;border-radius:999px;
+background:linear-gradient(90deg,#ff5ca8,#d96fff);
+color:#fff;text-decoration:none;margin:10px 10px 0 0;font-weight:600;
+}
+section{padding:90px 6%}
+.title{text-align:center;font-size:2.5rem;margin-bottom:40px}
+.grid{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;
+}
+.card{padding:25px}
+.card:hover{transform:translateY(-8px);transition:.3s}
+.timeline{display:grid;gap:20px}
+footer{text-align:center;padding:40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.stat{text-align:center;padding:25px}
+.num{font-size:2.2rem;font-weight:800;color:var(--pink)}
+@media(max-width:900px){
+.hero-wrap{grid-template-columns:1fr}
+.hero-text h1{font-size:2.8rem}
+}
+</style>
+</head>
+<body>
+
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+
+<nav>
+<div class="logo">AULIA</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#research">Research</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-wrap">
+<div class="hero-text glass">
+<h1>Hi, I'm<br><span>Aulia Febriyanti</span></h1>
+<br>
+<h3>GIS Analyst • Data Scientist • Cloud Enthusiast • Web Developer</h3>
+<br>
+<p>Personal portfolio dengan nuansa Pink Glowmorphism + Glassmorphism premium yang menampilkan project, riset, pengalaman, dan kemampuan teknologi secara modern.</p>
+<a href="#projects" class="btn">Explore Projects</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<div class="hero-img glass">
+<img src="https://drive.google.com/uc?export=view&id=1o45E9GY7meMDNgQp7fcR-SicYd87JAw5">
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="title">Highlights</h2>
+<div class="stats">
+<div class="glass stat"><div class="num">25+</div>Projects</div>
+<div class="glass stat"><div class="num">10+</div>Research</div>
+<div class="glass stat"><div class="num">15+</div>Certificates</div>
+<div class="glass stat"><div class="num">5+</div>Tech Areas</div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">About Me</h2>
+<div class="glass card">
+Saya memiliki ketertarikan pada GIS, Spatial Analysis, Web GIS, Data Science, Machine Learning, Cloud Computing, dan pengembangan aplikasi berbasis web modern.
+</div>
+</section>
+
+<section id="skills">
+<h2 class="title">Skills</h2>
+<div class="grid">
+<div class="glass card">ArcGIS & QGIS</div>
+<div class="glass card">Remote Sensing</div>
+<div class="glass card">Python & Machine Learning</div>
+<div class="glass card">Google Cloud Platform</div>
+<div class="glass card">HTML CSS JavaScript</div>
+<div class="glass card">Spatial Analysis</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Featured Projects</h2>
+<div class="grid">
+<div class="glass card">Web GIS Kerukunan Beragama</div>
+<div class="glass card">Cloud Architecture Analysis</div>
+<div class="glass card">Machine Learning Classification</div>
+<div class="glass card">GIS Buffer Analysis</div>
+<div class="glass card">Interactive Dashboard</div>
+<div class="glass card">Spatial Research Platform</div>
+</div>
+</section>
+
+<section id="research">
+<h2 class="title">Research</h2>
+<div class="timeline">
+<div class="glass card">Spatial Analysis & Urban Development</div>
+<div class="glass card">GIS-Based Accessibility Study</div>
+<div class="glass card">Machine Learning Research</div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="title">Experience Timeline</h2>
+<div class="timeline">
+<div class="glass card">Research & Academic Projects</div>
+<div class="glass card">GIS Analysis & Mapping</div>
+<div class="glass card">Cloud Computing Learning Journey</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact</h2>
+<div class="glass card">
+<h3>Let's Work Together</h3>
+<p>Email : your-email@example.com</p>
+<p>LinkedIn : linkedin.com</p>
+<p>GitHub : github.com</p>
+</div>
+</section>
+
+<footer>
+© 2026 Aulia Febriyanti — Pink Glowmorphism Portfolio
+</footer>
+
+</body>
+</html>
